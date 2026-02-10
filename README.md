@@ -65,8 +65,8 @@ TaskTunes mengusung gaya **Neo-Brutalism**, yang ditandai dengan:
 ---
 
 ## 👨‍💻 Pembuat
-**[Nama Kamu di Sini]**
-*   Mahasiswa di [Nama Universitas Kamu]
+**Adhitya Maulana Wijaya**
+*   Mahasiswa di Universitas Kuningan
 *   Antusias dalam Pengembangan Android & UI Design
 
 ---
